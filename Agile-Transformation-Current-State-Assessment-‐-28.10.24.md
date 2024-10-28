@@ -146,21 +146,100 @@ The Reinvention Navigator (RN) project is undergoing significant transformation 
   - Create information architecture
   - Standardize tool usage
 
-## 4. Metrics & Measurements
+## 4. Governance & Steering
 
-### Current Metrics
+### Metrics & Measurements
 **Rating**: 🔴 Red
 - **Strengths**:
-  - Basic velocity tracking
+  - Basic velocity tracking established
   - Release metrics available
+  - Azure DevOps reporting capabilities in place
+  - Some team-level metrics being tracked
+
 - **Gaps**:
   - Limited value stream metrics
-  - No quality metrics
+  - No quality metrics framework
   - Missing predictability measures
+  - Inconsistent metrics across teams
+  - No consolidated program-level dashboard
+  - Limited visibility into team performance
+
 - **Recommendations**:
-  - Implement value stream metrics
-  - Create quality dashboard
-  - Establish predictability measures
+  - Implement value stream metrics (lead time, cycle time)
+  - Create quality dashboard (defects, technical debt)
+  - Establish predictability measures (velocity, burndown)
+  - Define program-level KPIs
+  - Set up automated metrics collection
+  - Create central reporting dashboard
+
+### Governance Forums & Steering
+**Rating**: 🟡 Yellow
+- **Strengths**:
+  - Leadership team established (Jason, Nandita, Ksenia, Carly, Sangeeta)
+  - Weekly leadership connects happening
+  - Basic escalation paths exist
+  - Product management oversight in place
+  - Regular release planning meetings
+
+- **Gaps**:
+  - Unclear decision-making framework
+  - Inconsistent program-level ceremonies
+  - Limited cross-team coordination forums
+  - Ad-hoc stakeholder management
+  - No standard governance cadence
+  - Missing risk management process
+  - Limited visibility into program status
+  - Informal prioritization process
+
+- **Recommendations**:
+  1. Establish Tiered Governance Structure:
+     - Strategic Steering (Monthly)
+       - Leadership team
+       - Strategic decisions
+       - Portfolio prioritization
+       - Resource allocation
+     
+     - Program Sync (Bi-weekly)
+       - Product Managers
+       - Engineering Leads
+       - Progress review
+       - Dependency resolution
+       - Risk management
+     
+     - Scrum of Scrums (Weekly)
+       - Scrum Masters
+       - Team Leads
+       - Cross-team coordination
+       - Impediment resolution
+
+  2. Implement Standard Meeting Cadence:
+     - Release Planning (Monthly)
+     - Backlog Refinement (Weekly)
+     - Sprint Reviews (Bi-weekly)
+     - Program Demo (Monthly)
+     - Stakeholder Updates (Bi-weekly)
+
+  3. Create Clear Decision Framework:
+     - Decision rights matrix
+     - Escalation paths
+     - Risk thresholds
+     - Change control process
+     - Exception handling
+
+  4. Establish Program Artifacts:
+     - Program board
+     - Risk register
+     - Dependency matrix
+     - Status reports
+     - Performance dashboards
+     - Release calendar
+
+  5. Define Communication Framework:
+     - Stakeholder mapping
+     - Communication channels
+     - Reporting templates
+     - Meeting structures
+     - Information flow
 
 ## 5. Priority Focus Areas
 
