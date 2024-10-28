@@ -1,6 +1,4 @@
 # Reinvention Navigator
-## Agile Transformation Current State Assessment
-### October 2024
 
 ## Executive Summary
 
