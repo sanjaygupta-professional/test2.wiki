@@ -42,6 +42,26 @@ This document describes the end-to-end workflow for managing features from initi
   - Define success criteria
   - Support prioritization discussions
 
+## Definition of Ready
+- Stakeholder request received with:
+  - Clear business need identified
+  - Target users/customers identified  
+  - Expected business outcomes described
+  - Initial timeline expectations noted
+
+## Definition of Done
+- Feature request created in ADO with:
+  - Problem/opportunity statement documented
+  - Business value articulated 
+  - Success criteria defined
+  - Key stakeholders identified and tagged
+  - Initial size estimate (S/M/L/XL) assigned
+  - Feature categorized and tagged appropriately
+  - Priority level assigned
+
+## Process Owner
+Product Manager
+
 ## Phase 2: Discovery
 
 ### Purpose
@@ -87,6 +107,28 @@ This document describes the end-to-end workflow for managing features from initi
   - Provide domain expertise
   - Validate problem statement
   - Support business case development
+
+## Definition of Ready
+- Feature request logged with all DoD criteria met
+- Required stakeholders available for discovery sessions
+- Access to necessary market/customer data available
+- Technical SMEs identified and available
+
+## Definition of Done
+- Discovery document completed with:
+  - Detailed problem statement validated by stakeholders
+  - Target user personas defined
+  - Market/competitor analysis completed
+  - Technical feasibility assessment done
+  - Dependencies and constraints identified
+  - Success metrics defined and baselined
+  - High-level solution approach agreed
+  - Rough effort estimate provided
+  - ROI/business case completed
+  - Go/No-go decision made and documented
+
+## Process Owner
+Product Manager
 
 ## Phase 3: Concept Design
 
@@ -134,6 +176,28 @@ This document describes the end-to-end workflow for managing features from initi
   - Review technical design
   - Validate approach
 
+## Definition of Ready
+- Discovery document completed and approved
+- Required designers and architects available
+- Design guidelines and constraints documented
+- Technical requirements understood
+
+## Definition of Done
+- Concept Design package completed with:
+  - User flows documented and reviewed
+  - High-level wireframes created
+  - Technical architecture approach defined
+  - Integration points identified
+  - Data model draft completed
+  - Security considerations documented
+  - Performance requirements defined
+  - Initial stakeholder review completed
+  - Refined effort estimate provided
+  - Design review completed and signed off
+
+## Process Owner
+Product Manager/UX Lead
+
 ## Phase 4: Prototype
 
 ### Purpose
@@ -179,6 +243,28 @@ This document describes the end-to-end workflow for managing features from initi
 - Users/Stakeholders:
   - Provide feedback
   - Validate design
+
+## Definition of Ready
+- Concept design package completed and approved
+- Test users identified and available
+- Required tools and environments available
+- Technical spikes completed if needed
+
+## Definition of Done
+- Prototype package completed with:
+  - Interactive prototype created and accessible
+  - User testing conducted with at least 5 users
+  - Feedback documented and analyzed
+  - Design iterations completed based on feedback
+  - Technical approach validated
+  - Performance considerations documented
+  - Security review completed
+  - Updated effort estimate provided
+  - Stakeholder demo conducted
+  - Prototype sign-off received
+
+## Process Owner
+UX Lead/Product Manager
 
 ## Phase 5: Ready for Build (Final Design)
 
@@ -228,6 +314,30 @@ This document describes the end-to-end workflow for managing features from initi
   - Test scenarios
   - Test plan
 
+## Definition of Ready
+- Prototype feedback incorporated
+- Final design resources available
+- Engineering team identified
+- QA team engaged
+
+## Definition of Done
+- Build package completed with:
+  - Final UI/UX specs completed
+  - Technical design document approved
+  - User stories written and groomed
+  - Acceptance criteria defined for all stories
+  - Test scenarios documented
+  - Security requirements finalized
+  - Performance criteria defined
+  - Development estimates completed
+  - Implementation plan created
+  - Release plan drafted
+  - All required approvals obtained
+  - Build team acceptance received
+
+## Process Owner
+Product Owner/Engineering Lead
+
 ## Phase 6: In Build
 
 ### Purpose
@@ -275,6 +385,32 @@ This document describes the end-to-end workflow for managing features from initi
 - DevOps:
   - Deployment support
   - Environment management
+
+## Definition of Ready
+- Build package complete with all DoD criteria met
+- Development team fully staffed
+- Environments ready
+- Dependencies resolved or planned
+- Required services/APIs available
+
+## Definition of Done
+- Implementation completed with:
+  - All user stories implemented
+  - Code review completed
+  - Unit tests passed
+  - Integration tests passed
+  - QA testing completed
+  - UAT completed and signed off
+  - Performance testing passed
+  - Security testing passed
+  - Documentation updated
+  - Release notes prepared
+  - Deployment plan approved
+  - No blocking defects open
+  - Production deployment completed
+
+## Process Owner
+Engineering Lead
 
 ## Phase 7: Done
 
@@ -347,3 +483,26 @@ This document describes the end-to-end workflow for managing features from initi
 - Issues raised early
 - Documentation maintained
 - Regular retrospectives
+
+# Phase 7: Done - Definitions
+
+## Definition of Ready
+- All In Build DoD criteria met
+- Feature deployed to production
+- Stakeholders available for final review
+
+## Definition of Done
+- Feature completion verified:
+  - Production verification completed
+  - Stakeholder demo conducted
+  - Success metrics baseline captured
+  - Documentation finalized
+  - Support team trained
+  - Knowledge transfer completed
+  - Retrospective conducted
+  - Lessons learned documented
+  - All tickets closed
+  - Feature marked as complete
+
+## Process Owner
+Product Manager
