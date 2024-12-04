@@ -248,6 +248,6 @@ Process Efficiency:
 - User testing feedback incorporation rate
 - Engineering engagement levels
 
-The program should establish regular checkpoints to review these metrics and adjust approach as needed. Success in implementing these recommendations will position the program for sustained delivery effectiveness while building the foundation for future scale.
+The program should establish regular checkpoints to review these metrics and adjust the approach as needed. Success in implementing these recommendations will position the program for sustained delivery effectiveness while building the foundation for future scale.
 
-This report was prepared by the Scrum of Scrums Master based on the December 5 scaled planning session. Implementation of these recommendations should begin immediately to support January delivery objectives while building long-term program capability.
+This report was prepared by the Scrum of Scrums Master based on the December 3 scaled planning session. Implementation of these recommendations should begin immediately to support January delivery objectives while building long-term program capability.
